@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "controlnet-basics"
+version = "0.2.0"
+description = "Canny ControlNet with FLUX.1-dev, and SDXL base + refiner, as a small CLI package"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Faizan Munsaf" }]
+dependencies = [
+    "numpy",
+    "pillow",
+    "opencv-python-headless",
+    "pyyaml",
+]
+
+[project.optional-dependencies]
+# Needed only to run the diffusion pipelines (GPU recommended).
+gen = [
+    "torch>=2.1",
+    "diffusers>=0.30",
+    "transformers>=4.40",
+    "accelerate>=0.30",
+    "safetensors",
+    "sentencepiece",
+    "protobuf",
+]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+controlnet-basics = "controlnet_basics.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["controlnet_basics*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

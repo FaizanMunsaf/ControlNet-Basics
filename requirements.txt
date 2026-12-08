@@ -1,3 +1,4 @@
+# Same as `pip install -e ".[gen]"`; pyproject.toml is the main definition.
 torch>=2.1
 diffusers>=0.30
 transformers>=4.40
@@ -5,7 +6,8 @@ accelerate>=0.30
 safetensors
 sentencepiece
 protobuf
-opencv-python
+opencv-python-headless
 numpy
 pillow
-# optional: xformers (for --xformers on SDXL)
+pyyaml
+# optional: xformers (for --xformers)

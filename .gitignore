@@ -6,3 +6,9 @@ __pycache__/
 output_image.png
 flux_canny_output.png
 cat_floatie.png
+outputs/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
