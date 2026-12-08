@@ -1,2 +1,8 @@
 .qodo
-/venv
+/venv0
+.venv/
+__pycache__/
+*.pyc
+output_image.png
+flux_canny_output.png
+cat_floatie.png
