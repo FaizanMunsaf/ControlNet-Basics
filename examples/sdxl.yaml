@@ -1,0 +1,8 @@
+# Usage: controlnet-basics sdxl --config examples/sdxl.yaml
+prompt: A majestic lion jumping from a big stone at night
+negative_prompt: blurry, low quality
+steps: 40
+high_noise_frac: 0.8
+seed: 42
+runtime:
+  attention_slicing: true

@@ -1,0 +1,4 @@
+# One prompt per line; use with --prompts-file examples/prompts.txt
+a watercolor city street at dusk
+a pencil sketch of a cat in a pool float
+a neon cyberpunk version of the same scene

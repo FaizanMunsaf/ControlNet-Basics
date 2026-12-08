@@ -1,0 +1,14 @@
+# Usage: controlnet-basics flux-canny --config examples/flux_canny.yaml --grid
+# Any flag given on the command line overrides the value here.
+image: https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/diffusers/non-enhanced-prompt.png
+prompt: a watercolor painting of a cat floating in a pool, soft evening light
+preprocessor: canny   # canny | sobel | grayscale
+low: 100
+high: 200
+control_scale: 0.6
+steps: 30
+guidance: 3.5
+seed: 42
+runtime:
+  device: auto
+  cpu_offload: true   # helps on GPUs with less VRAM
